@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autocartpvp",
+  "version": "2.0.0+26.1.2",
+  "name": "Ryo PvP (Cart, Pearl, Mace)",
+  "description": "Auto cart, pearl catch, shield breaker, attribute swap.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.cartpvp.AutoCartPvP",
+      "com.cartpvp.AutoPearlCatch",
+      "com.cartpvp.CombatAssist"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1.2",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
