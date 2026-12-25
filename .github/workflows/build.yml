@@ -5,6 +5,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Susun file
+        run: |
+          mkdir -p src/main/java/com/cartpvp src/main/resources/assets/autocartpvp/lang
+          cp *.java src/main/java/com/cartpvp/
+          cp fabric.mod.json src/main/resources/
+          cp en_us.json src/main/resources/assets/autocartpvp/lang/
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
